@@ -84,13 +84,10 @@ function App() {
                         <b>Learn About Myself</b>
                     </h2>
                     <p>
-                        I'm currently learning HTML, CSS, Bootstrap,
-                        and JavaScript, while exploring Java and
-                        TypeScript. My goal is to become a Full-Stack
-                        Developer. With a background in Graphic
-                        Designing, I enjoy combining creativity with
-                        technology to build responsive and
-                        user-friendly applications.
+                        I'm currently learning HTML, CSS, Bootstrap, and JavaScript while 
+                        exploring Java and TypeScript. My goal is to become a Full-Stack 
+                        Developer, continuously improving my skills and knowledge to build 
+                        creative, responsive, and user-friendly applications.
                     </p>
                     <div className="buttons">
                         <Button text="Learn More..." onClick={goToSkills} />
