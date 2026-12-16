@@ -1,70 +1,32 @@
-# 🚀 My Portfolio – React.js
+# React + TypeScript + Vite
 
-Welcome to my personal portfolio! This project showcases my journey in web development, my skills, and the projects I am building while learning modern web technologies.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 👨‍💻 About Me
+Currently, two official plugins are available:
 
-Hi, I'm **Muhammad Ahsan Ansari**, an aspiring Full-Stack Developer currently learning Web & App Development at Saylani IT Training Center (SIT).
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-I'm passionate about learning new technologies, improving my coding skills, and building creative and user-friendly web experiences.
+## React Compiler
 
-## 🛠️ Technologies Used
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- React.js
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
+## Expanding the Oxlint configuration
 
-## ✨ Features
+If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
 
-- Personal portfolio website
-- Reusable React components
-- Responsive user interface
-- Skills showcase
-- Modern and clean design
-
-## 📂 Project Setup
-
-To run this project locally:
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/Ahsanansari786/My-portfolio-react-js.git
+```json
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "options": {
+    "typeAware": true
+  },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  }
+}
 ```
 
-**2. Navigate to the project folder**
-
-```bash
-cd My-portfolio-react-js
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Start the development server**
-
-```bash
-npm run dev
-```
-
-## 🎯 My Goal
-
-My goal is to become a professional Full-Stack Developer by continuously learning, practicing, and building real-world projects.
-
-## 🔗 Connect With Me
-
-- **GitHub:** [Ahsanansari786](https://github.com/Ahsanansari786)
-- **Portfolio:** [My Portfolio](https://ahsan-ansari-portfolio.netlify.app/)
-
----
-
-⭐ If you like this project, feel free to give it a star!
-
-**Learning Today. Building Tomorrow.** 🚀
-
-© 2026 Muhammad Ahsan Ansari. All Rights Reserved.
+See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
