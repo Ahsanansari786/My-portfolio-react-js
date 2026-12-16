@@ -538,3 +538,281 @@ nav {
     transform: translateY(-4px);
     box-shadow: 0 6px 20px var(--button-shadow);
 }
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* TABLETS AND SMALL LAPTOPS */
+@media (max-width: 992px) {
+
+    .about-section {
+        padding: 60px 40px;
+        gap: 35px;
+    }
+
+    .skills-section {
+        padding: 70px 40px;
+    }
+
+    .skills {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .skill {
+        flex: 1 1 40%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .contact-form {
+        max-width: 650px;
+    }
+}
+
+
+/* TABLETS */
+@media (max-width: 768px) {
+
+    nav {
+        height: auto;
+        min-height: 60px;
+    }
+
+    .navbar {
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo b {
+        font-size: 23px;
+    }
+
+    .nav-links ul {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .hero-content {
+        padding: 160px 25px 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        padding: 60px 30px;
+        text-align: center;
+    }
+
+    .about_me {
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .about_me h1 {
+        font-size: 34px;
+    }
+
+    .about-image img {
+        max-width: 300px;
+        height: 300px;
+    }
+
+    .skills-section {
+        padding: 60px 30px;
+    }
+
+    .skills-heading h1 {
+        font-size: 34px;
+    }
+
+    .skills-heading p {
+        font-size: 15px;
+    }
+
+    .contact-form {
+        padding: 35px 30px;
+    }
+
+    .contact-form h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    nav {
+        min-height: 55px;
+    }
+
+    .navbar {
+        justify-content: center;
+        padding: 10px 12px;
+    }
+
+    .logo b {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        width: 100%;
+    }
+
+    .nav-links ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero-content {
+        padding: 155px 15px 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 11px 25px;
+        font-size: 14px;
+    }
+
+    .about-section {
+        padding: 45px 18px;
+        gap: 30px;
+    }
+
+    .about_me {
+        padding: 10px 15px;
+    }
+
+    .about_me h1 {
+        font-size: 29px;
+    }
+
+    .about_me h2 {
+        font-size: 19px;
+    }
+
+    .about_me p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .about-image img {
+        max-width: 250px;
+        height: 250px;
+    }
+
+    .skills-section {
+        padding: 50px 18px;
+    }
+
+    .skills-heading h1 {
+        font-size: 29px;
+    }
+
+    .skills-heading p {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .skills {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .skill {
+        width: 100%;
+        flex: 1 1 100%;
+        padding: 28px 20px;
+    }
+
+    .skill h1 {
+        font-size: 24px;
+    }
+
+    .skill p {
+        font-size: 14px;
+    }
+
+    .contact-me {
+        padding: 50px 15px;
+    }
+
+    .contact-form {
+        padding: 30px 20px;
+    }
+
+    .contact-form h1 {
+        font-size: 29px;
+    }
+
+    .contact-inputs input,
+    .contact-inputs textarea {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 360px) {
+
+    .logo b {
+        font-size: 19px;
+    }
+
+    .nav-links ul {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .about_me h1,
+    .skills-heading h1,
+    .contact-form h1 {
+        font-size: 25px;
+    }
+
+}
