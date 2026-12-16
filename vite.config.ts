@@ -3,8 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  devtools: {base: '/My-portfolio-react-js/',
-    apply: 'serve',
-  },
-  plugins: [react()],
+    base: '/My-portfolio-react-js/',
+
+    plugins: [react()],
 })
