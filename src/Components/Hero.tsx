@@ -9,7 +9,7 @@ function Hero() {
 
     return (
         <div className="hero-content">
-            <h1>Welcome To My Portfolio!</h1>
+            <h1>Welcome To My <span>Portfolio</span>!</h1>
 
             <p>
                 Aspiring Front-End Developer currently learning
